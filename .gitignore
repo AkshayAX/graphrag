@@ -23,7 +23,6 @@ venv/
 .conda
 .tmp
 
-.env
 build.zip
 
 .turbo
@@ -58,3 +57,5 @@ docsite/
 
 # Jupyter notebook
 .ipynb_checkpoints/
+config.bat
+node_modules
